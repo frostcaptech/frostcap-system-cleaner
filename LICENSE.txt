@@ -1,0 +1,21 @@
+FrostCap System Cleaner - Free Software License
+
+Copyright (c) 2026 FrostCap Tech. All rights reserved.
+
+FrostCap System Cleaner is free for personal and commercial use, for life.
+There is no payment, no subscription and no sign-up.
+
+You may:
+- Install and use this software on any number of your own computers.
+
+You may not:
+- Sell this software, or charge anyone money for it.
+- Change this software and share the changed copy as your own.
+- Pretend that you made this software.
+
+Privacy: FrostCap System Cleaner works fully offline. It does not collect or send any of your data. The clean reports stay on your computer.
+
+This software is given "as is", without any warranty. FrostCap Tech is not responsible for any loss or damage from using it.
+Third-party parts and their licenses are listed in the licenses folder next to the app.
+
+Website: https://frostcaptech.com
